@@ -6,3 +6,4 @@ dist/
 *.egg-info/
 weights/
 .DS_Store
+tests/goldens/*.npz
