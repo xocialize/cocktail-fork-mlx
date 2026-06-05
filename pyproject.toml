@@ -1,0 +1,31 @@
+[project]
+name = "cocktail-fork-mlx"
+version = "0.1.0"
+description = "Apple MLX port of MERL's MRX (Multi-Resolution CrossNet) — 3-stem (music/speech/sfx) soundtrack separation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "MVS Collective (xocialize)" }]
+dependencies = [
+    "mlx>=0.31",
+    "numpy",
+    "huggingface_hub",
+    "soundfile",
+    "scipy",
+    "pyloudnorm",
+]
+
+[project.optional-dependencies]
+# PyTorch is a DEV-only dependency for parity testing — end users never need it.
+parity = ["torch==2.4.*", "torchaudio==2.4.*"]
+dev = ["pytest"]
+
+[project.scripts]
+cocktail-fork-mlx = "cocktail_fork_mlx.separate:cli_main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["cocktail_fork_mlx"]

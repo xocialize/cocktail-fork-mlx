@@ -1,0 +1,8 @@
+.venv*/
+refs/
+__pycache__/
+*.pyc
+dist/
+*.egg-info/
+weights/
+.DS_Store
