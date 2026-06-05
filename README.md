@@ -5,8 +5,9 @@ mixture into three stems: **music**, **speech**, and **sound effects (sfx)**. Ru
 on Apple Silicon.
 
 - **Upstream:** [merlresearch/cocktail-fork-separation](https://github.com/merlresearch/cocktail-fork-separation) (MIT) · *The Cocktail Fork Problem*, ICASSP 2022.
+- **Weights:** [mlx-community collection](https://huggingface.co/collections/mlx-community/cocktail-fork-mrx-mlx-6a233f3f10f42cd5e654af23) — `Cocktail-Fork-MRX` (default) + `-paper` / `-adapted-loudness` / `-adapted-eq` variants.
 - **License:** MIT.
-- **Status:** 🚧 in progress (Phase 0 — scaffold + PyTorch oracle + goldens complete).
+- **Status:** ✅ published — numerically exact vs PyTorch (full-forward `8.94e-08`); 33 tests pass.
 
 ## Quick Start (planned)
 
